@@ -22,6 +22,7 @@
 * [@ngrx/entity on Github](https://github.com/ngrx/platform/blob/master/docs/entity/README.md)
 * [Introducing @ngrx/entity](https://medium.com/ngrx/introducing-ngrx-entity-598176456e15)
 * [Presentation: Why nobody told me about ngrx/entity? by Gerard Sans](https://slides.com/gerardsans/frontendlove-ngrx-entity)
+* [NgRx/Entity Example](https://www.concretepage.com/angular-2/ngrx/ngrx-entity-example)
 ## Store-devtools
 * [@ngrx/store-devtools](https://github.com/ngrx/platform/blob/master/docs/store-devtools/README.md)
 ## Schematics
