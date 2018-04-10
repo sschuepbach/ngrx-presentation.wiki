@@ -1,7 +1,7 @@
 # Bausteine
 
 ## createSelector
-Die Funktion `createSelector` nimmt bis zu acht (#Selector)[_Selector_]-Funktionen als Argument sowie eine _Projector_-Funktion zur Extrahierung und Aggregierung des benötigten Stücks des _state_.
+Die Funktion `createSelector` nimmt bis zu acht [_Selector_](#selector)-Funktionen als Argument sowie eine _Projector_-Funktion zur Extrahierung und Aggregierung des benötigten Stücks des _state_.
 
 ```typescript
 function createSelector<State, S1, Result>(
@@ -11,7 +11,7 @@ function createSelector<State, S1, Result>(
 ```
 
 ## createFeatureSelector
-Die Funktion `createFeatureSelector` gibt eine Funktion (#createSelector)[`createSelector`] zurück, die
+Die Funktion `createFeatureSelector` gibt eine Funktion [`createSelector`](#createselector) zurück, die
 den übergebenen Namen des _feature state_ auflöst und den _feature state_ zurückgibt.
 
 ```typescript
