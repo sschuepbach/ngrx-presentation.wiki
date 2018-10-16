@@ -12,6 +12,7 @@
 * [Comprehensive Introduction to @ngrx/store](https://gist.github.com/btroncone/a6e4347326749f938510)
 * [NgRx/Store 4 + Angular 5 Tutorial](https://www.concretepage.com/angular-2/ngrx/ngrx-store-4-angular-5-tutorial)
 * [NGRX Store: Understanding State Selectors](https://toddmotto.com/ngrx-store-understanding-state-selectors)
+* [NgRx: Parameterized selectors](https://blog.angularindepth.com/ngrx-parameterized-selector-e3f610529f8)
 ## Effects
 * [@ngrx/effects on Github](https://github.com/ngrx/platform/blob/master/docs/effects/README.md)
 * [The Basics of “ngrx/effects”, @Effect, and Async Middleware for “ngrx/store” in Angular 2](https://medium.com/@flashMasterJim/the-basics-of-ngrx-effects-effect-and-async-middleware-for-ngrx-store-in-angular-2-f25587493329)
